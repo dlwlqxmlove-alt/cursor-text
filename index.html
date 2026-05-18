@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UiFolio Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="portfolio-card" aria-label="Designer portfolio landing page">
+        <header class="site-header">
+          <a class="brand" href="#" aria-label="UiFolio home">
+            <span class="brand-mark"></span>
+            <span>UiFolio</span>
+          </a>
+
+          <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav class="site-nav" aria-label="Main navigation">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#service">Service</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </header>
+
+        <section id="hero" class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Project Designer</p>
+            <h1>Markus Räikkönen</h1>
+            <p class="hero-text">I am a Product Designer based in London, specializing in UX/UI.</p>
+            <div class="button-row">
+              <a class="primary-button" href="#contact">Download CV</a>
+              <a class="text-link" href="#projects">Showcase My Work</a>
+            </div>
+          </div>
+
+          <div class="hero-art" aria-label="Portrait illustration">
+            <div class="portrait-bg"></div>
+            <div class="portrait-person">
+              <div class="hair"></div>
+              <div class="head">
+                <span class="glasses left"></span>
+                <span class="glasses right"></span>
+              </div>
+              <div class="neck"></div>
+              <div class="shirt">
+                <span class="arm left-arm"></span>
+                <span class="arm right-arm"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider-dots" aria-label="Hero slide indicators">
+            <span class="active"></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </section>
+
+        <section id="about" class="about">
+          <div class="service-grid" id="service">
+            <article class="service-card">
+              <span class="service-icon">UX</span>
+              <h3>User Research</h3>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">UI</span>
+              <h3>Visual Design</h3>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">TS</span>
+              <h3>User Testing</h3>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">PR</span>
+              <h3>Prototyping</h3>
+            </article>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow">About Me</p>
+            <h2>Better design,<br />better experiences</h2>
+            <p>
+              I partner with startups and teams to turn complex digital products into clean,
+              memorable experiences. My process blends user research, interface design, and
+              fast prototyping.
+            </p>
+            <div class="button-row">
+              <a class="primary-button" href="#contact">Contact me</a>
+              <a class="text-link" href="#projects">Download CV</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" class="showcase">
+          <div class="video-card" aria-label="Portfolio video preview">
+            <div class="video-window">
+              <div class="video-person">
+                <div class="mini-hair"></div>
+                <div class="mini-head">
+                  <span class="mini-glasses left"></span>
+                  <span class="mini-glasses right"></span>
+                </div>
+                <div class="mini-shirt">
+                  <span class="mini-arm"></span>
+                </div>
+              </div>
+            </div>
+            <div class="video-controls">
+              <button class="play-button" type="button" aria-label="Play portfolio video"></button>
+              <span class="progress-track">
+                <span class="progress-fill"></span>
+              </span>
+              <span class="time">2:43</span>
+            </div>
+          </div>
+
+          <div class="showcase-dots left"></div>
+          <div class="showcase-dots right"></div>
+          <div class="showcase-rings" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </section>
+
+        <section class="client-services">
+          <div class="client-copy">
+            <p class="eyebrow">My Service</p>
+            <h2>Things I can do for my clients</h2>
+            <p>
+              I work with product teams and founders to shape clear design systems, landing
+              pages, and app experiences that people enjoy using.
+            </p>
+            <div class="button-row">
+              <a class="primary-button" href="#contact">Hire me</a>
+              <a class="text-link" href="#projects">Download CV</a>
+            </div>
+          </div>
+
+          <div class="service-list">
+            <article class="detail-card">
+              <h3>Brand Identity</h3>
+              <p>Create memorable visual systems that make your product feel consistent.</p>
+              <a href="#">Explore More</a>
+            </article>
+            <article class="detail-card">
+              <h3>Product Design</h3>
+              <p>Design useful interfaces from early wireframes to production-ready screens.</p>
+              <a href="#">Explore More</a>
+            </article>
+            <article class="detail-card">
+              <h3>Interaction Design</h3>
+              <p>Prototype flows, micro-interactions, and motion that make products easier.</p>
+              <a href="#">Explore More</a>
+            </article>
+            <article class="detail-card">
+              <h3>App Design</h3>
+              <p>Build polished mobile and web app layouts for modern digital services.</p>
+              <a href="#">Explore More</a>
+            </article>
+          </div>
+        </section>
+
+        <footer id="contact" class="site-footer">
+          <div class="footer-main">
+            <div class="footer-brand">
+              <a class="brand" href="#" aria-label="UiFolio home">
+                <span class="brand-mark"></span>
+                <span>UiFolio</span>
+              </a>
+              <p>
+                Product designer helping teams create clear, beautiful, and conversion-focused
+                digital experiences.
+              </p>
+            </div>
+
+            <div class="footer-column">
+              <h3>Contact</h3>
+              <a href="mailto:markus@uifolio.com">markus@uifolio.com</a>
+              <a href="tel:+442079460118">+44 20 7946 0118</a>
+              <span>London, United Kingdom</span>
+            </div>
+
+            <div class="footer-column">
+              <h3>Services</h3>
+              <a href="#service">User Research</a>
+              <a href="#service">Product Design</a>
+              <a href="#service">Prototyping</a>
+            </div>
+
+            <div class="footer-column">
+              <h3>Follow</h3>
+              <a href="#">Dribbble</a>
+              <a href="#">Behance</a>
+              <a href="#">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>© 2026 UiFolio. All rights reserved.</p>
+            <a href="#hero">Back to top</a>
+          </div>
+        </footer>
+
+        <div class="decor decor-dots"></div>
+        <div class="decor decor-grid"></div>
+        <div class="decor decor-triangle"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
